@@ -1038,3 +1038,27 @@ body>header #pcMobileMenuToggle:focus-visible,body>header #settingsGear:focus-vi
 #binderLanding .binder-options:not(.library-options)>.binder-options-menu>button{text-align:center!important}
 @media screen and (max-width:700px){body>header #pcMobileMenu{left:50%!important;right:auto!important;transform:translateX(-50%);text-align:center!important;box-sizing:border-box}body>header #pcMobileMenu>button{text-align:center!important}}
 </style>
+<style id="pc-liquid-glass-640">
+@media screen {
+:root{--pc-glass:color-mix(in srgb,var(--theme-surface,#fff) 88%,transparent);--pc-rim:color-mix(in srgb,var(--theme-border,#cbd5e1) 65%,transparent);--pc-shadow:0 12px 36px rgba(30,48,76,.09),0 2px 5px rgba(30,48,76,.05),inset 0 1px 0 rgba(255,255,255,.85);--pc-gloss:linear-gradient(155deg,rgba(255,255,255,.38),transparent 55%)}
+body:not(.binder-performance):not(:has(#scoreReader:not([hidden]))){background:radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--theme-accent,#0754a5) 9%,transparent),transparent 45%),radial-gradient(ellipse at 95% 24%,color-mix(in srgb,var(--theme-accent,#0754a5) 5%,transparent),transparent 48%),var(--theme-bg,#f4f6fa)!important;background-attachment:fixed!important; -webkit-font-smoothing:antialiased}
+body>header{background:transparent!important;box-shadow:none!important}body>header h1,main .toolbar h2{letter-spacing:-.035em}body>nav{background:var(--pc-glass)!important;border:1px solid var(--pc-rim)!important;border-radius:999px!important;box-shadow:var(--pc-shadow)!important;backdrop-filter:blur(22px) saturate(155%);-webkit-backdrop-filter:blur(22px) saturate(155%)}
+body>nav button.active{background:var(--pc-gloss),var(--theme-soft,#eaf1fa)!important;border:1px solid var(--pc-rim)!important;box-shadow:0 2px 7px #172b4d12,inset 0 1px 0 #ffffffb0!important;border-radius:999px!important;color:var(--theme-accent,#0754a5)!important}
+@media(min-width:701px){body>nav{width:max-content;max-width:92%;margin:12px auto 8px!important;padding:5px!important;gap:4px!important;justify-content:center}body>nav button{padding:10px clamp(12px,2vw,28px)!important;border-radius:999px!important}}
+:is(.panel,.stats,.record-card,.calendar-grid,.scroll){border:1px solid var(--pc-rim)!important;border-radius:20px!important;box-shadow:var(--pc-shadow)!important}
+:is(.panel,.stats,.record-card){background:var(--pc-gloss),var(--pc-glass)!important}
+:is(.scroll,.calendar-grid){background:var(--theme-surface,#fff)!important}
+:is(#metroPopup,#settingsDialog,#pcDialog,#instrumentForm,#pcMobileMenu,.record-menu,.nb-menu,.binder-options-menu,.utility div){background:var(--pc-gloss),var(--pc-glass)!important;border:1px solid var(--pc-rim)!important;border-radius:22px!important;box-shadow:0 18px 65px #172b4d29,inset 0 1px 0 #ffffffc0!important;backdrop-filter:blur(26px) saturate(160%);-webkit-backdrop-filter:blur(26px) saturate(160%)}
+:is(.record-menu,.nb-menu,.binder-options-menu,#pcMobileMenu) button{background:transparent!important;border-radius:12px!important}
+:is(.record-menu,.nb-menu,.binder-options-menu,#pcMobileMenu) button:hover{background:var(--theme-soft,#eaf1fa)!important}
+:is(#settingsGear,#recordLesson,#practiceOptions>button,#metroLauncher,.record-play){box-shadow:0 4px 13px #172b4d16,inset 0 1px 0 #ffffffa0!important}
+:is(.pc-week-pill,.pc-month-pill,#metroLauncher){background-image:linear-gradient(155deg,#ffffff30,transparent 55%,#00000012)!important;box-shadow:0 5px 15px #172b4d20,inset 0 1px 0 #ffffff65!important}
+html #instrumentLanding .instrument-tile-base{background:var(--pc-gloss),var(--pc-glass)!important;border:1px solid var(--pc-rim)!important;box-shadow:var(--pc-shadow)!important}
+html #instrumentLanding .instrument-tile .instrument-circle{box-shadow:0 9px 22px #172b4d25,inset 0 2px 3px #ffffff70!important}
+:is(.tool-tabs,.sound-options){border-radius:999px!important;padding:4px!important;background:var(--theme-soft,#eaf1fa)!important;box-shadow:inset 0 1px 4px #172b4d12}
+:is(.tool-tabs button,.sound-options span){border-radius:999px!important}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--theme-accent,#0754a5);outline-offset:3px}
+@media(prefers-reduced-transparency:reduce){:root{--pc-glass:var(--theme-surface,#fff)}body>nav,:is(#metroPopup,#settingsDialog,#pcDialog,#instrumentForm,#pcMobileMenu,.record-menu,.nb-menu,.binder-options-menu,.utility div){backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
+@supports not (color:color-mix(in srgb,white,transparent)){:root{--pc-glass:var(--theme-surface,#fff);--pc-rim:var(--theme-border,#d5dce5)}}
+}
+</style>
